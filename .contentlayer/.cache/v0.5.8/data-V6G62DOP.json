@@ -1,0 +1,56 @@
+{
+  "cacheItemsMap": {
+    "hello-world.mdx": {
+      "document": {
+        "title": "我的第一篇 3D 博客文章",
+        "date": "2026-04-28T00:00:00.000Z",
+        "category": "技术",
+        "summary": "这是我个人网站的第一篇博文，展示了 Contentlayer 的强大功能。以后我只需要在这里写 Markdown，网站就会自动更新。",
+        "body": {
+          "raw": "\n# 欢迎来到我的数字花园\n\n这是我使用 **Next.js** 和 **Contentlayer** 搭建的个人空间。\n\n## 为什么选择这个技术栈？\n\n1. **性能极快**：静态生成技术让页面瞬间加载。\n2. **极简维护**：我只需要关注内容（Markdown），不需要频繁修改代码。\n3. **无限可能**：我可以在文章里插入我写的任何 React 组件。\n\n### 接下来要做什么？\n\n我将逐步丰富我的首页，并在这里记录我的技术冒险。\n\n```javascript\nconsole.log(\"Hello, World!\");\n```\n",
+          "code": "var Component=(()=>{var p=Object.create;var o=Object.defineProperty;var g=Object.getOwnPropertyDescriptor;var m=Object.getOwnPropertyNames;var u=Object.getPrototypeOf,y=Object.prototype.hasOwnProperty;var f=(r,n)=>()=>(n||r((n={exports:{}}).exports,n),n.exports),b=(r,n)=>{for(var a in n)o(r,a,{get:n[a],enumerable:!0})},i=(r,n,a,c)=>{if(n&&typeof n==\"object\"||typeof n==\"function\")for(let l of m(n))!y.call(r,l)&&l!==a&&o(r,l,{get:()=>n[l],enumerable:!(c=g(n,l))||c.enumerable});return r};var k=(r,n,a)=>(a=r!=null?p(u(r)):{},i(n||!r||!r.__esModule?o(a,\"default\",{value:r,enumerable:!0}):a,r)),x=r=>i(o({},\"__esModule\",{value:!0}),r);var s=f((F,t)=>{t.exports=_jsx_runtime});var j={};b(j,{default:()=>h,frontmatter:()=>B});var e=k(s()),B={title:\"\\u6211\\u7684\\u7B2C\\u4E00\\u7BC7 3D \\u535A\\u5BA2\\u6587\\u7AE0\",date:\"2026-04-28\",category:\"\\u6280\\u672F\",summary:\"\\u8FD9\\u662F\\u6211\\u4E2A\\u4EBA\\u7F51\\u7AD9\\u7684\\u7B2C\\u4E00\\u7BC7\\u535A\\u6587\\uFF0C\\u5C55\\u793A\\u4E86 Contentlayer \\u7684\\u5F3A\\u5927\\u529F\\u80FD\\u3002\\u4EE5\\u540E\\u6211\\u53EA\\u9700\\u8981\\u5728\\u8FD9\\u91CC\\u5199 Markdown\\uFF0C\\u7F51\\u7AD9\\u5C31\\u4F1A\\u81EA\\u52A8\\u66F4\\u65B0\\u3002\"};function d(r){let n={a:\"a\",code:\"code\",figure:\"figure\",h1:\"h1\",h2:\"h2\",h3:\"h3\",li:\"li\",ol:\"ol\",p:\"p\",pre:\"pre\",span:\"span\",strong:\"strong\",...r.components};return(0,e.jsxs)(e.Fragment,{children:[(0,e.jsxs)(n.h1,{id:\"\\u6B22\\u8FCE\\u6765\\u5230\\u6211\\u7684\\u6570\\u5B57\\u82B1\\u56ED\",children:[(0,e.jsx)(n.a,{className:\"subheading-anchor\",\"aria-label\":\"Link to section\",href:\"#\\u6B22\\u8FCE\\u6765\\u5230\\u6211\\u7684\\u6570\\u5B57\\u82B1\\u56ED\",children:(0,e.jsx)(n.span,{className:\"icon icon-link\"})}),\"\\u6B22\\u8FCE\\u6765\\u5230\\u6211\\u7684\\u6570\\u5B57\\u82B1\\u56ED\"]}),`\n`,(0,e.jsxs)(n.p,{children:[\"\\u8FD9\\u662F\\u6211\\u4F7F\\u7528 \",(0,e.jsx)(n.strong,{children:\"Next.js\"}),\" \\u548C \",(0,e.jsx)(n.strong,{children:\"Contentlayer\"}),\" \\u642D\\u5EFA\\u7684\\u4E2A\\u4EBA\\u7A7A\\u95F4\\u3002\"]}),`\n`,(0,e.jsxs)(n.h2,{id:\"\\u4E3A\\u4EC0\\u4E48\\u9009\\u62E9\\u8FD9\\u4E2A\\u6280\\u672F\\u6808\",children:[(0,e.jsx)(n.a,{className:\"subheading-anchor\",\"aria-label\":\"Link to section\",href:\"#\\u4E3A\\u4EC0\\u4E48\\u9009\\u62E9\\u8FD9\\u4E2A\\u6280\\u672F\\u6808\",children:(0,e.jsx)(n.span,{className:\"icon icon-link\"})}),\"\\u4E3A\\u4EC0\\u4E48\\u9009\\u62E9\\u8FD9\\u4E2A\\u6280\\u672F\\u6808\\uFF1F\"]}),`\n`,(0,e.jsxs)(n.ol,{children:[`\n`,(0,e.jsxs)(n.li,{children:[(0,e.jsx)(n.strong,{children:\"\\u6027\\u80FD\\u6781\\u5FEB\"}),\"\\uFF1A\\u9759\\u6001\\u751F\\u6210\\u6280\\u672F\\u8BA9\\u9875\\u9762\\u77AC\\u95F4\\u52A0\\u8F7D\\u3002\"]}),`\n`,(0,e.jsxs)(n.li,{children:[(0,e.jsx)(n.strong,{children:\"\\u6781\\u7B80\\u7EF4\\u62A4\"}),\"\\uFF1A\\u6211\\u53EA\\u9700\\u8981\\u5173\\u6CE8\\u5185\\u5BB9\\uFF08Markdown\\uFF09\\uFF0C\\u4E0D\\u9700\\u8981\\u9891\\u7E41\\u4FEE\\u6539\\u4EE3\\u7801\\u3002\"]}),`\n`,(0,e.jsxs)(n.li,{children:[(0,e.jsx)(n.strong,{children:\"\\u65E0\\u9650\\u53EF\\u80FD\"}),\"\\uFF1A\\u6211\\u53EF\\u4EE5\\u5728\\u6587\\u7AE0\\u91CC\\u63D2\\u5165\\u6211\\u5199\\u7684\\u4EFB\\u4F55 React \\u7EC4\\u4EF6\\u3002\"]}),`\n`]}),`\n`,(0,e.jsxs)(n.h3,{id:\"\\u63A5\\u4E0B\\u6765\\u8981\\u505A\\u4EC0\\u4E48\",children:[(0,e.jsx)(n.a,{className:\"subheading-anchor\",\"aria-label\":\"Link to section\",href:\"#\\u63A5\\u4E0B\\u6765\\u8981\\u505A\\u4EC0\\u4E48\",children:(0,e.jsx)(n.span,{className:\"icon icon-link\"})}),\"\\u63A5\\u4E0B\\u6765\\u8981\\u505A\\u4EC0\\u4E48\\uFF1F\"]}),`\n`,(0,e.jsx)(n.p,{children:\"\\u6211\\u5C06\\u9010\\u6B65\\u4E30\\u5BCC\\u6211\\u7684\\u9996\\u9875\\uFF0C\\u5E76\\u5728\\u8FD9\\u91CC\\u8BB0\\u5F55\\u6211\\u7684\\u6280\\u672F\\u5192\\u9669\\u3002\"}),`\n`,(0,e.jsx)(n.figure,{\"data-rehype-pretty-code-figure\":\"\",children:(0,e.jsx)(n.pre,{style:{backgroundColor:\"#282c34\",color:\"#abb2bf\"},tabIndex:\"0\",\"data-language\":\"javascript\",\"data-theme\":\"one-dark-pro\",children:(0,e.jsx)(n.code,{\"data-language\":\"javascript\",\"data-theme\":\"one-dark-pro\",style:{display:\"grid\"},children:(0,e.jsxs)(n.span,{\"data-line\":\"\",children:[(0,e.jsx)(n.span,{style:{color:\"#E5C07B\"},children:\"console\"}),(0,e.jsx)(n.span,{style:{color:\"#ABB2BF\"},children:\".\"}),(0,e.jsx)(n.span,{style:{color:\"#61AFEF\"},children:\"log\"}),(0,e.jsx)(n.span,{style:{color:\"#ABB2BF\"},children:\"(\"}),(0,e.jsx)(n.span,{style:{color:\"#98C379\"},children:'\"Hello, World!\"'}),(0,e.jsx)(n.span,{style:{color:\"#ABB2BF\"},children:\");\"})]})})})})]})}function h(r={}){let{wrapper:n}=r.components||{};return n?(0,e.jsx)(n,{...r,children:(0,e.jsx)(d,{...r})}):d(r)}return x(j);})();\n;return Component;"
+        },
+        "_id": "hello-world.mdx",
+        "_raw": {
+          "sourceFilePath": "hello-world.mdx",
+          "sourceFileName": "hello-world.mdx",
+          "sourceFileDir": ".",
+          "contentType": "mdx",
+          "flattenedPath": "hello-world"
+        },
+        "type": "Post",
+        "url": "/blog/hello-world",
+        "slug": "hello-world"
+      },
+      "documentHash": "1777420575775",
+      "hasWarnings": false,
+      "documentTypeName": "Post"
+    },
+    "尝试第二篇博客.md": {
+      "document": {
+        "title": "尝试第二篇博客",
+        "date": "2026-04-29T00:00:00.000Z",
+        "category": "技术",
+        "summary": "在这里输入文章简短摘要...",
+        "body": {
+          "raw": "\n# 尝试第二篇博客\n\n在此处开始编写您的内容...\n",
+          "code": "var Component=(()=>{var d=Object.create;var s=Object.defineProperty;var p=Object.getOwnPropertyDescriptor;var u=Object.getOwnPropertyNames;var x=Object.getPrototypeOf,_=Object.prototype.hasOwnProperty;var f=(t,n)=>()=>(n||t((n={exports:{}}).exports,n),n.exports),j=(t,n)=>{for(var a in n)s(t,a,{get:n[a],enumerable:!0})},c=(t,n,a,o)=>{if(n&&typeof n==\"object\"||typeof n==\"function\")for(let r of u(n))!_.call(t,r)&&r!==a&&s(t,r,{get:()=>n[r],enumerable:!(o=p(n,r))||o.enumerable});return t};var g=(t,n,a)=>(a=t!=null?d(x(t)):{},c(n||!t||!t.__esModule?s(a,\"default\",{value:t,enumerable:!0}):a,t)),y=t=>c(s({},\"__esModule\",{value:!0}),t);var m=f((C,i)=>{i.exports=_jsx_runtime});var b={};j(b,{default:()=>h,frontmatter:()=>M});var e=g(m()),M={title:\"\\u5C1D\\u8BD5\\u7B2C\\u4E8C\\u7BC7\\u535A\\u5BA2\",date:\"2026-04-29\",category:\"\\u6280\\u672F\",summary:\"\\u5728\\u8FD9\\u91CC\\u8F93\\u5165\\u6587\\u7AE0\\u7B80\\u77ED\\u6458\\u8981...\"};function l(t){let n={a:\"a\",h1:\"h1\",p:\"p\",span:\"span\",...t.components};return(0,e.jsxs)(e.Fragment,{children:[(0,e.jsxs)(n.h1,{id:\"\\u5C1D\\u8BD5\\u7B2C\\u4E8C\\u7BC7\\u535A\\u5BA2\",children:[(0,e.jsx)(n.a,{className:\"subheading-anchor\",\"aria-label\":\"Link to section\",href:\"#\\u5C1D\\u8BD5\\u7B2C\\u4E8C\\u7BC7\\u535A\\u5BA2\",children:(0,e.jsx)(n.span,{className:\"icon icon-link\"})}),\"\\u5C1D\\u8BD5\\u7B2C\\u4E8C\\u7BC7\\u535A\\u5BA2\"]}),`\n`,(0,e.jsx)(n.p,{children:\"\\u5728\\u6B64\\u5904\\u5F00\\u59CB\\u7F16\\u5199\\u60A8\\u7684\\u5185\\u5BB9...\"})]})}function h(t={}){let{wrapper:n}=t.components||{};return n?(0,e.jsx)(n,{...t,children:(0,e.jsx)(l,{...t})}):l(t)}return y(b);})();\n;return Component;"
+        },
+        "_id": "尝试第二篇博客.md",
+        "_raw": {
+          "sourceFilePath": "尝试第二篇博客.md",
+          "sourceFileName": "尝试第二篇博客.md",
+          "sourceFileDir": ".",
+          "contentType": "markdown",
+          "flattenedPath": "尝试第二篇博客"
+        },
+        "type": "Post",
+        "url": "/blog/尝试第二篇博客",
+        "slug": "尝试第二篇博客"
+      },
+      "documentHash": "1777422768399",
+      "hasWarnings": false,
+      "documentTypeName": "Post"
+    }
+  }
+}
